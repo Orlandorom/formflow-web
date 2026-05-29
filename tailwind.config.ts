@@ -11,6 +11,15 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        estado: {
+          recibido: "#6B7280", // gris
+          asignado: "#3B82F6", // azul
+          gestion: "#F59E0B", // ámbar
+          revision: "#8B5CF6", // morado
+          aprobado: "#10B981", // verde
+          rechazado: "#EF4444", // rojo
+          devuelto: "#F97316", // naranja
+        },
       },
     },
   },
