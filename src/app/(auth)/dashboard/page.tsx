@@ -9,6 +9,8 @@ import {
   Users,
 } from "lucide-react";
 
+export const dynamic = "force-dynamic";
+
 export const metadata = {
   title: "Dashboard - FormFlow",
   description: "Panel de control de FormFlow",
